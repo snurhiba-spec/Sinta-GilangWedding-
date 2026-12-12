@@ -1,0 +1,46 @@
+[
+  {
+    "id": "canva-1797050918451",
+    "sectionId": "section-verse",
+    "label": "Elemen Canva #1",
+    "src": "Elemen 1.png",
+    "width": 243,
+    "x": 93,
+    "y": 588,
+    "rotation": 0,
+    "zIndex": 25
+  },
+  {
+    "id": "canva-1797050957553",
+    "sectionId": "section-date",
+    "label": "Elemen Canva #2",
+    "src": "Elemen 2.png",
+    "width": 138,
+    "x": 161,
+    "y": -1,
+    "rotation": 353,
+    "zIndex": 25
+  },
+  {
+    "id": "canva-1797051192579",
+    "sectionId": "section-couple",
+    "label": "Elemen Canva #3",
+    "src": "Elemen 5.png",
+    "width": 147,
+    "x": -73,
+    "y": 519,
+    "rotation": 328,
+    "zIndex": 25
+  },
+  {
+    "id": "canva-1797051710713",
+    "sectionId": "section-event",
+    "label": "Elemen Canva #5",
+    "src": "Elemen 6.png",
+    "width": 280,
+    "x": 220,
+    "y": -45,
+    "rotation": 0,
+    "zIndex": 25
+  }
+]
